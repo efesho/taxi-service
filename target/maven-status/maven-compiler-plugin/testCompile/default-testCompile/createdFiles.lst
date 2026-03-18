@@ -1,0 +1,12 @@
+com\taxi\config\TestSecurityConfig.class
+com\taxi\controller\AuthControllerTest.class
+com\taxi\repository\UserRepositoryTest.class
+com\taxi\repository\OrderRepositoryTest.class
+com\taxi\service\AuthServiceImplTest.class
+com\taxi\service\JwtTokenProviderTest.class
+com\taxi\controller\OrderControllerTest.class
+com\taxi\controller\AdminControllerTest.class
+com\taxi\service\UserServiceImplTest.class
+com\taxi\repository\DriverRepositoryTest.class
+com\taxi\service\DriverServiceImplTest.class
+com\taxi\service\OrderServiceImplTest.class

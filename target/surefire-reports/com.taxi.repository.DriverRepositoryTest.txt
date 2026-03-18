@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.taxi.repository.DriverRepositoryTest
+-------------------------------------------------------------------------------
+Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.074 s -- in com.taxi.repository.DriverRepositoryTest
